@@ -8,6 +8,7 @@
       "name_key": "UI_trait_artistic",
       "description_key": "UI_trait_artisticdesc",
       "shortcut": 300,
+	  "icon_path": "https://i.imgur.com/6S6rfAe.png",
       "cost": 3,
       "xp_boosts": {
         "Art": 1
@@ -17,6 +18,7 @@
       "name_key": "UI_trait_disciplined",
       "description_key": "UI_trait_disciplineddesc",
       "shortcut": 301,
+	  "icon_path": "https://i.imgur.com/jAzYwZW.png",
       "cost": 10,
       "xp_boosts": {
         "Strength": 1,
@@ -29,6 +31,7 @@
       "name_key": "UI_trait_couchpotato",
       "description_key": "UI_trait_couchpotatodesc",
       "shortcut": 302,
+	  "icon_path": "https://i.imgur.com/s3FOvDX.png",
       "cost": -8,
       "xp_boosts": {
         "Strength": -1,
@@ -39,6 +42,7 @@
       "name_key": "UI_trait_virtuoso",
       "description_key": "UI_trait_virtuosodesc",
       "shortcut": 303,
+	  "icon_path": "https://i.imgur.com/nXSKuIq.png",
       "cost": 3,
       "xp_boosts": {
         "Music": 1
@@ -48,12 +52,14 @@
       "name_key": "UI_trait_tonedeaf",
       "description_key": "UI_trait_tonedeafdesc",
       "shortcut": 304,
+	  "icon_path": "https://i.imgur.com/h4Ls147.png",
       "cost": -3
     },
     "PartyAnimal": {
       "name_key": "UI_trait_partyanimal",
       "description_key": "UI_trait_partyanimaldesc",
       "shortcut": 305,
+	  "icon_path": "https://i.imgur.com/dQxoxNQ.png",
       "cost": 2,
       "xp_boosts": {
         "Dancing": 1
@@ -63,24 +69,28 @@
       "name_key": "UI_trait_killjoy",
       "description_key": "UI_trait_killjoydesc",
       "shortcut": 306,
+	  "icon_path": "https://i.imgur.com/MJCmzdw.png",
       "cost": -1
     },
     "Sloppy": {
       "name_key": "UI_trait_sloppy",
       "description_key": "UI_trait_sloppydesc",
       "shortcut": 307,
+	  "icon_path": "https://i.imgur.com/tTWyF0F.png",
       "cost": -3
     },
     "CleanFreak": {
       "name_key": "UI_trait_cleanfreak",
       "description_key": "UI_trait_cleanfreakdesc",
       "shortcut": 308,
+	  "icon_path": "https://i.imgur.com/QumzbaK.png",
       "cost": -6
     },
     "Tidy": {
       "name_key": "UI_trait_tidy",
       "description_key": "UI_trait_tidydesc",
       "shortcut": 309,
+	  "icon_path": "https://i.imgur.com/mVecguT.png",
       "cost": 2,
       "xp_boosts": {
         "Cleaning": 1
@@ -90,204 +100,238 @@
       "name_key": "UI_trait_disco",
       "description_key": "UI_trait_discodesc",
       "shortcut": 320,
+	  "icon_path": "https://i.imgur.com/qhQmJK7.png",
       "cost": 0
     },
     "discono": {
       "name_key": "UI_trait_discono",
       "description_key": "UI_trait_disconodesc",
       "shortcut": 321,
+	  "icon_path": "https://i.imgur.com/ovYeAV7.png",
       "cost": 0
     },
     "beach": {
       "name_key": "UI_trait_beach",
       "description_key": "UI_trait_beachdesc",
       "shortcut": 322,
+	  "icon_path": "https://i.imgur.com/0BFFEJ2.png",
       "cost": 0
     },
     "beachno": {
       "name_key": "UI_trait_beachno",
       "description_key": "UI_trait_beachnodesc",
       "shortcut": 323,
+	  "icon_path": "https://i.imgur.com/9vzVmdN.png",
       "cost": 0
     },
     "classical": {
       "name_key": "UI_trait_classical",
       "description_key": "UI_trait_classicaldesc",
       "shortcut": 324,
+	  "icon_path": "https://i.imgur.com/cyLhAfE.png",
       "cost": 0
     },
     "classicalno": {
       "name_key": "UI_trait_classicalno",
       "description_key": "UI_trait_classicalnodesc",
       "shortcut": 325,
+	  "icon_path": "https://i.imgur.com/lyUHNYc.png",
       "cost": 0
     },
     "country": {
       "name_key": "UI_trait_country",
       "description_key": "UI_trait_countrydesc",
       "shortcut": 326,
+	  "icon_path": "https://i.imgur.com/BZrNdsB.png",
       "cost": 0
     },
     "countryno": {
       "name_key": "UI_trait_countryno",
       "description_key": "UI_trait_countrynodesc",
       "shortcut": 327,
+	  "icon_path": "https://i.imgur.com/YkwNGkF.png",
       "cost": 0
     },
     "holiday": {
       "name_key": "UI_trait_holiday",
       "description_key": "UI_trait_holidaydesc",
       "shortcut": 328,
+	  "icon_path": "https://i.imgur.com/TEWBd1a.png",
       "cost": 0
     },
     "holidayno": {
       "name_key": "UI_trait_holidayno",
       "description_key": "UI_trait_holidaynodesc",
       "shortcut": 329,
+	  "icon_path": "https://i.imgur.com/vw1ffnX.png",
       "cost": 0
     },
     "jazz": {
       "name_key": "UI_trait_jazz",
       "description_key": "UI_trait_jazzdesc",
       "shortcut": 330,
+	  "icon_path": "https://i.imgur.com/mXXSU7L.png",
       "cost": 0
     },
     "jazzno": {
       "name_key": "UI_trait_jazzno",
       "description_key": "UI_trait_jazznodesc",
       "shortcut": 331,
+	  "icon_path": "https://i.imgur.com/G8Zhdwx.png",
       "cost": 0
     },
     "metal": {
       "name_key": "UI_trait_metal",
       "description_key": "UI_trait_metaldesc",
       "shortcut": 332,
+	  "icon_path": "https://i.imgur.com/AxgnJLL.png",
       "cost": 0
     },
     "metalno": {
       "name_key": "UI_trait_metalno",
       "description_key": "UI_trait_metalnodesc",
       "shortcut": 333,
+	  "icon_path": "https://i.imgur.com/0eYXKE9.png",
       "cost": 0
     },
     "muzak": {
       "name_key": "UI_trait_muzak",
       "description_key": "UI_trait_muzakdesc",
       "shortcut": 334,
+	  "icon_path": "https://i.imgur.com/3KZPIWQ.png",
       "cost": 0
     },
     "muzakno": {
       "name_key": "UI_trait_muzakno",
       "description_key": "UI_trait_muzaknodesc",
       "shortcut": 335,
+	  "icon_path": "https://i.imgur.com/9Ttfv08.png",
       "cost": 0
     },
     "pop": {
       "name_key": "UI_trait_pop",
       "description_key": "UI_trait_popdesc",
       "shortcut": 336,
+	  "icon_path": "https://i.imgur.com/sjTtTDj.png",
       "cost": 0
     },
     "popno": {
       "name_key": "UI_trait_popno",
       "description_key": "UI_trait_popnodesc",
       "shortcut": 337,
+	  "icon_path": "https://i.imgur.com/Ihh67TD.png",
       "cost": 0
     },
     "rap": {
       "name_key": "UI_trait_rap",
       "description_key": "UI_trait_rapdesc",
       "shortcut": 338,
+	  "icon_path": "https://i.imgur.com/GmA6Bmf.png",
       "cost": 0
     },
     "rapno": {
       "name_key": "UI_trait_rapno",
       "description_key": "UI_trait_rapnodesc",
       "shortcut": 339,
+	  "icon_path": "https://i.imgur.com/26HPnXI.png",
       "cost": 0
     },
     "rbsoul": {
       "name_key": "UI_trait_rbsoul",
       "description_key": "UI_trait_rbsouldesc",
       "shortcut": 340,
+	  "icon_path": "https://i.imgur.com/cqAigYB.png",
       "cost": 0
     },
     "rbsoulno": {
       "name_key": "UI_trait_rbsoulno",
       "description_key": "UI_trait_rbsoulnodesc",
       "shortcut": 341,
+	  "icon_path": "https://i.imgur.com/xa4bgml.png",
       "cost": 0
     },
     "reggae": {
       "name_key": "UI_trait_reggae",
       "description_key": "UI_trait_reggaedesc",
       "shortcut": 342,
+	  "icon_path": "https://i.imgur.com/VYERWHM.png",
       "cost": 0
     },
     "reggaeno": {
       "name_key": "UI_trait_reggaeno",
       "description_key": "UI_trait_reggaenodesc",
       "shortcut": 343,
+	  "icon_path": "https://i.imgur.com/qBbGmqq.png",
       "cost": 0
     },
     "rock": {
       "name_key": "UI_trait_rock",
       "description_key": "UI_trait_rockdesc",
       "shortcut": 344,
+	  "icon_path": "https://i.imgur.com/TOMsRbV.png",
       "cost": 0
     },
     "rockno": {
       "name_key": "UI_trait_rockno",
       "description_key": "UI_trait_rocknodesc",
       "shortcut": 345,
+	  "icon_path": "https://i.imgur.com/cEaz4Ow.png",
       "cost": 0
     },
     "world": {
       "name_key": "UI_trait_world",
       "description_key": "UI_trait_worlddesc",
       "shortcut": 346,
+	  "icon_path": "https://i.imgur.com/yAK5fsp.png",
       "cost": 0
     },
     "worldno": {
       "name_key": "UI_trait_worldno",
       "description_key": "UI_trait_worldnodesc",
       "shortcut": 347,
+	  "icon_path": "https://i.imgur.com/lM6YhRE.png",
       "cost": 0
     },
     "salsa": {
       "name_key": "UI_trait_salsa",
       "description_key": "UI_trait_salsadesc",
       "shortcut": 348,
+	  "icon_path": "https://i.imgur.com/vPGlUO6.png",
       "cost": 0
     },
     "salsano": {
       "name_key": "UI_trait_salsano",
       "description_key": "UI_trait_salsanodesc",
       "shortcut": 349,
+	  "icon_path": "https://i.imgur.com/EfLqAFC.png",
       "cost": 0
     },
     "LightDrinker": {
       "name_key": "UI_trait_lightdrink",
       "description_key": "UI_trait_lightdrinkdesc",
       "shortcut": 360,
+	  "icon_path": "https://i.imgur.com/rPyel9d.png",
       "cost": -2
     },
     "HeavyDrinker": {
       "name_key": "UI_trait_harddrink",
       "description_key": "UI_trait_harddrinkdesc",
       "shortcut": 361,
+	  "icon_path": "https://i.imgur.com/cImVi8U.png",
       "cost": 3
     },
     "TrashTalker": {
       "name_key": "UI_trait_TrashTalker",
       "description_key": "UI_trait_TrashTalkerDesc",
       "shortcut": 380,
+	  "icon_path": "https://i.imgur.com/TocGs0e.png",
       "cost": -3
     },
     "schizophrenia": {
       "name_key": "UI_trait_Schizophrenia",
       "description_key": "UI_trait_SchizophreniaDesc",
       "shortcut": 390,
+	  "icon_path": "https://i.imgur.com/ACBnRTv.png",
       "cost": -7
     }
   },
