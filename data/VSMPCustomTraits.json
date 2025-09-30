@@ -1,0 +1,466 @@
+{
+  "id": "VSMPCustomTraits",
+  "name": "V-SMP Custom Traits",
+  "author": "Shiva Rose",
+  "shortcut": 77,
+  "traits": {
+    "Artistic": {
+      "name_key": "UI_trait_artistic",
+      "description_key": "UI_trait_artisticdesc",
+      "shortcut": 300,
+      "cost": 3,
+      "xp_boosts": {
+        "Art": 1
+      }
+    },
+    "Disciplined": {
+      "name_key": "UI_trait_disciplined",
+      "description_key": "UI_trait_disciplineddesc",
+      "shortcut": 301,
+      "cost": 10,
+      "xp_boosts": {
+        "Strength": 1,
+        "Fitness": 1,
+        "Meditation": 1,
+        "Nimble": 1
+      }
+    },
+    "CouchPotato": {
+      "name_key": "UI_trait_couchpotato",
+      "description_key": "UI_trait_couchpotatodesc",
+      "shortcut": 302,
+      "cost": -8,
+      "xp_boosts": {
+        "Strength": -1,
+        "Fitness": -1
+      }
+    },
+    "Virtuoso": {
+      "name_key": "UI_trait_virtuoso",
+      "description_key": "UI_trait_virtuosodesc",
+      "shortcut": 303,
+      "cost": 3,
+      "xp_boosts": {
+        "Music": 1
+      }
+    },
+    "ToneDeaf": {
+      "name_key": "UI_trait_tonedeaf",
+      "description_key": "UI_trait_tonedeafdesc",
+      "shortcut": 304,
+      "cost": -3
+    },
+    "PartyAnimal": {
+      "name_key": "UI_trait_partyanimal",
+      "description_key": "UI_trait_partyanimaldesc",
+      "shortcut": 305,
+      "cost": 2,
+      "xp_boosts": {
+        "Dancing": 1
+      }
+    },
+    "Killjoy": {
+      "name_key": "UI_trait_killjoy",
+      "description_key": "UI_trait_killjoydesc",
+      "shortcut": 306,
+      "cost": -1
+    },
+    "Sloppy": {
+      "name_key": "UI_trait_sloppy",
+      "description_key": "UI_trait_sloppydesc",
+      "shortcut": 307,
+      "cost": -3
+    },
+    "CleanFreak": {
+      "name_key": "UI_trait_cleanfreak",
+      "description_key": "UI_trait_cleanfreakdesc",
+      "shortcut": 308,
+      "cost": -6
+    },
+    "Tidy": {
+      "name_key": "UI_trait_tidy",
+      "description_key": "UI_trait_tidydesc",
+      "shortcut": 309,
+      "cost": 2,
+      "xp_boosts": {
+        "Cleaning": 1
+      }
+    },
+    "disco": {
+      "name_key": "UI_trait_disco",
+      "description_key": "UI_trait_discodesc",
+      "shortcut": 320,
+      "cost": 0
+    },
+    "discono": {
+      "name_key": "UI_trait_discono",
+      "description_key": "UI_trait_disconodesc",
+      "shortcut": 321,
+      "cost": 0
+    },
+    "beach": {
+      "name_key": "UI_trait_beach",
+      "description_key": "UI_trait_beachdesc",
+      "shortcut": 322,
+      "cost": 0
+    },
+    "beachno": {
+      "name_key": "UI_trait_beachno",
+      "description_key": "UI_trait_beachnodesc",
+      "shortcut": 323,
+      "cost": 0
+    },
+    "classical": {
+      "name_key": "UI_trait_classical",
+      "description_key": "UI_trait_classicaldesc",
+      "shortcut": 324,
+      "cost": 0
+    },
+    "classicalno": {
+      "name_key": "UI_trait_classicalno",
+      "description_key": "UI_trait_classicalnodesc",
+      "shortcut": 325,
+      "cost": 0
+    },
+    "country": {
+      "name_key": "UI_trait_country",
+      "description_key": "UI_trait_countrydesc",
+      "shortcut": 326,
+      "cost": 0
+    },
+    "countryno": {
+      "name_key": "UI_trait_countryno",
+      "description_key": "UI_trait_countrynodesc",
+      "shortcut": 327,
+      "cost": 0
+    },
+    "holiday": {
+      "name_key": "UI_trait_holiday",
+      "description_key": "UI_trait_holidaydesc",
+      "shortcut": 328,
+      "cost": 0
+    },
+    "holidayno": {
+      "name_key": "UI_trait_holidayno",
+      "description_key": "UI_trait_holidaynodesc",
+      "shortcut": 329,
+      "cost": 0
+    },
+    "jazz": {
+      "name_key": "UI_trait_jazz",
+      "description_key": "UI_trait_jazzdesc",
+      "shortcut": 330,
+      "cost": 0
+    },
+    "jazzno": {
+      "name_key": "UI_trait_jazzno",
+      "description_key": "UI_trait_jazznodesc",
+      "shortcut": 331,
+      "cost": 0
+    },
+    "metal": {
+      "name_key": "UI_trait_metal",
+      "description_key": "UI_trait_metaldesc",
+      "shortcut": 332,
+      "cost": 0
+    },
+    "metalno": {
+      "name_key": "UI_trait_metalno",
+      "description_key": "UI_trait_metalnodesc",
+      "shortcut": 333,
+      "cost": 0
+    },
+    "muzak": {
+      "name_key": "UI_trait_muzak",
+      "description_key": "UI_trait_muzakdesc",
+      "shortcut": 334,
+      "cost": 0
+    },
+    "muzakno": {
+      "name_key": "UI_trait_muzakno",
+      "description_key": "UI_trait_muzaknodesc",
+      "shortcut": 335,
+      "cost": 0
+    },
+    "pop": {
+      "name_key": "UI_trait_pop",
+      "description_key": "UI_trait_popdesc",
+      "shortcut": 336,
+      "cost": 0
+    },
+    "popno": {
+      "name_key": "UI_trait_popno",
+      "description_key": "UI_trait_popnodesc",
+      "shortcut": 337,
+      "cost": 0
+    },
+    "rap": {
+      "name_key": "UI_trait_rap",
+      "description_key": "UI_trait_rapdesc",
+      "shortcut": 338,
+      "cost": 0
+    },
+    "rapno": {
+      "name_key": "UI_trait_rapno",
+      "description_key": "UI_trait_rapnodesc",
+      "shortcut": 339,
+      "cost": 0
+    },
+    "rbsoul": {
+      "name_key": "UI_trait_rbsoul",
+      "description_key": "UI_trait_rbsouldesc",
+      "shortcut": 340,
+      "cost": 0
+    },
+    "rbsoulno": {
+      "name_key": "UI_trait_rbsoulno",
+      "description_key": "UI_trait_rbsoulnodesc",
+      "shortcut": 341,
+      "cost": 0
+    },
+    "reggae": {
+      "name_key": "UI_trait_reggae",
+      "description_key": "UI_trait_reggaedesc",
+      "shortcut": 342,
+      "cost": 0
+    },
+    "reggaeno": {
+      "name_key": "UI_trait_reggaeno",
+      "description_key": "UI_trait_reggaenodesc",
+      "shortcut": 343,
+      "cost": 0
+    },
+    "rock": {
+      "name_key": "UI_trait_rock",
+      "description_key": "UI_trait_rockdesc",
+      "shortcut": 344,
+      "cost": 0
+    },
+    "rockno": {
+      "name_key": "UI_trait_rockno",
+      "description_key": "UI_trait_rocknodesc",
+      "shortcut": 345,
+      "cost": 0
+    },
+    "world": {
+      "name_key": "UI_trait_world",
+      "description_key": "UI_trait_worlddesc",
+      "shortcut": 346,
+      "cost": 0
+    },
+    "worldno": {
+      "name_key": "UI_trait_worldno",
+      "description_key": "UI_trait_worldnodesc",
+      "shortcut": 347,
+      "cost": 0
+    },
+    "salsa": {
+      "name_key": "UI_trait_salsa",
+      "description_key": "UI_trait_salsadesc",
+      "shortcut": 348,
+      "cost": 0
+    },
+    "salsano": {
+      "name_key": "UI_trait_salsano",
+      "description_key": "UI_trait_salsanodesc",
+      "shortcut": 349,
+      "cost": 0
+    },
+    "LightDrinker": {
+      "name_key": "UI_trait_lightdrink",
+      "description_key": "UI_trait_lightdrinkdesc",
+      "shortcut": 360,
+      "cost": -2
+    },
+    "HeavyDrinker": {
+      "name_key": "UI_trait_harddrink",
+      "description_key": "UI_trait_harddrinkdesc",
+      "shortcut": 361,
+      "cost": 3
+    },
+    "TrashTalker": {
+      "name_key": "UI_trait_TrashTalker",
+      "description_key": "UI_trait_TrashTalkerDesc",
+      "shortcut": 380,
+      "cost": -3
+    },
+    "schizophrenia": {
+      "name_key": "UI_trait_Schizophrenia",
+      "description_key": "UI_trait_SchizophreniaDesc",
+      "shortcut": 390,
+      "cost": -7
+    }
+  },
+  "mutual_exclusives": [
+    [
+      "CouchPotato",
+      "Disciplined"
+    ],
+    [
+      "CouchPotato",
+      "Athletic"
+    ],
+    [
+      "CouchPotato",
+      "Fit"
+    ],
+    [
+      "CouchPotato",
+      "Gymnast"
+    ],
+    [
+      "CouchPotato",
+      "Jogger"
+    ],
+    [
+      "Disciplined",
+      "Overweight"
+    ],
+    [
+      "Disciplined",
+      "Obese"
+    ],
+    [
+      "Disciplined",
+      "Out of Shape"
+    ],
+    [
+      "Disciplined",
+      "Unfit"
+    ],
+    [
+      "Virtuoso",
+      "HardOfHearing"
+    ],
+    [
+      "Virtuoso",
+      "Deaf"
+    ],
+    [
+      "Virtuoso",
+      "ToneDeaf"
+    ],
+    [
+      "ToneDeaf",
+      "Deaf"
+    ],
+    [
+      "PartyAnimal",
+      "Killjoy"
+    ],
+    [
+      "PartyAnimal",
+      "Deaf"
+    ],
+    [
+      "Killjoy",
+      "Deaf"
+    ],
+    [
+      "CleanFreak",
+      "Sloppy"
+    ],
+    [
+      "Tidy",
+      "Sloppy"
+    ],
+    [
+      "LightDrinker",
+      "HeavyDrinker"
+    ],
+    [
+      "schizophrenia",
+      "Deaf"
+    ],
+    [
+      "schizophrenia",
+      "AdrenalineJunkie"
+    ]
+  ],
+  "lang": {
+    "UI_trait_artistic": "Artistic",
+    "UI_trait_artisticdesc": "Naturally gifted artists...",
+    "UI_trait_disciplined": "Disciplined",
+    "UI_trait_disciplineddesc": "Diligent and focused...",
+    "UI_trait_couchpotato": "Couch Potato",
+    "UI_trait_couchpotatodesc": "They prefer to stay home...",
+    "UI_trait_virtuoso": "Virtuoso",
+    "UI_trait_virtuosodesc": "Musicians at heart...",
+    "UI_trait_tonedeaf": "Tone Deaf",
+    "UI_trait_tonedeafdesc": "Not gifted with a good ear...",
+    "UI_trait_partyanimal": "Party Animal",
+    "UI_trait_partyanimaldesc": "The life of the party...",
+    "UI_trait_killjoy": "Killjoy",
+    "UI_trait_killjoydesc": "Large crowds and loud music are not your cup of tea.",
+    "UI_trait_cleanfreak": "Neat Freak",
+    "UI_trait_cleanfreakdesc": "They find solace in cleanliness...",
+    "UI_trait_sloppy": "Sloppy",
+    "UI_trait_sloppydesc": "Tidiness isn't their priority...",
+    "UI_trait_tidy": "Tidy",
+    "UI_trait_tidydesc": "Keeping their living space clean comes easy to them.",
+    "UI_trait_disco": "Likes Oldies Music",
+    "UI_trait_discodesc": "This person has a preference for oldies music.",
+    "UI_trait_discono": "Dislikes Oldies Music",
+    "UI_trait_disconodesc": "This person would prefer to hear anything but oldies music.",
+    "UI_trait_beach": "Likes Beach Music",
+    "UI_trait_beachdesc": "This person has a preference for beach music.",
+    "UI_trait_beachno": "Dislikes Beach Music",
+    "UI_trait_beachnodesc": "This person would prefer to hear anything but beach music.",
+    "UI_trait_classical": "Likes Classical Music",
+    "UI_trait_classicaldesc": "This person has a preference for classical music.",
+    "UI_trait_classicalno": "Dislikes Classical Music",
+    "UI_trait_classicalnodesc": "This person would prefer to hear anything but classical music.",
+    "UI_trait_country": "Likes Country Music",
+    "UI_trait_countrydesc": "This person has a preference for country music.",
+    "UI_trait_countryno": "Dislikes Country Music",
+    "UI_trait_countrynodesc": "This person would prefer to hear anything but country music.",
+    "UI_trait_holiday": "Likes Holiday Music",
+    "UI_trait_holidaydesc": "This person has a preference for holiday music.",
+    "UI_trait_holidayno": "Dislikes Holiday Music",
+    "UI_trait_holidaynodesc": "This person would prefer to hear anything but holiday music.",
+    "UI_trait_jazz": "Likes Jazz Music",
+    "UI_trait_jazzdesc": "This person has a preference for jazz music.",
+    "UI_trait_jazzno": "Dislikes Jazz Music",
+    "UI_trait_jazznodesc": "This person would prefer to hear anything but jazz music.",
+    "UI_trait_metal": "Likes Metal Music",
+    "UI_trait_metaldesc": "This person has a preference for metal music.",
+    "UI_trait_metalno": "Dislikes Metal Music",
+    "UI_trait_metalnodesc": "This person would prefer to hear anything but metal music.",
+    "UI_trait_muzak": "Likes Muzak Music",
+    "UI_trait_muzakdesc": "This person has a preference for muzak music.",
+    "UI_trait_muzakno": "Dislikes Muzak Music",
+    "UI_trait_muzaknodesc": "This person would prefer to hear anything but muzak music.",
+    "UI_trait_pop": "Likes Pop Music",
+    "UI_trait_popdesc": "This person has a preference for pop music.",
+    "UI_trait_popno": "Dislikes Pop Music",
+    "UI_trait_popnodesc": "This person would prefer to hear anything but pop music.",
+    "UI_trait_rap": "Likes Rap Music",
+    "UI_trait_rapdesc": "This person has a preference for rap music.",
+    "UI_trait_rapno": "Dislikes Rap Music",
+    "UI_trait_rapnodesc": "This person would prefer to hear anything but rap music.",
+    "UI_trait_rbsoul": "Likes Rb&Soul Music",
+    "UI_trait_rbsouldesc": "This person has a preference for rb&soul music.",
+    "UI_trait_rbsoulno": "Dislikes Rb&Soul Music",
+    "UI_trait_rbsoulnodesc": "This person would prefer to hear anything but rb&soul music.",
+    "UI_trait_reggae": "Likes Reggae Music",
+    "UI_trait_reggaedesc": "This person has a preference for reggae music.",
+    "UI_trait_reggaeno": "Dislikes Reggae Music",
+    "UI_trait_reggaenodesc": "This person would prefer to hear anything but reggae music.",
+    "UI_trait_rock": "Likes Rock Music",
+    "UI_trait_rockdesc": "This person has a preference for rock music.",
+    "UI_trait_rockno": "Dislikes Rock Music",
+    "UI_trait_rocknodesc": "This person would prefer to hear anything but rock music.",
+    "UI_trait_world": "Likes World Music",
+    "UI_trait_worlddesc": "This person has a preference for world music.",
+    "UI_trait_worldno": "Dislikes World Music",
+    "UI_trait_worldnodesc": "This person would prefer to hear anything but world music.",
+    "UI_trait_salsa": "Likes Salsa Music",
+    "UI_trait_salsadesc": "This person has a preference for salsa music.",
+    "UI_trait_salsano": "Dislikes Salsa Music",
+    "UI_trait_salsanodesc": "This person would prefer to hear anything but salsa music.",
+    "UI_trait_TrashTalker": "Trash Talker",
+    "UI_trait_TrashTalkerDesc": "Your mouth has a tendency to get you in trouble, but you can't help yourself.",
+    "UI_trait_Schizophrenia": "Schizophrenia",
+    "UI_trait_SchizophreniaDesc": "Messes with your perception of reality.\n- Hear sounds that may not be real,\n- May find it hard to sleep,\n- Tied to your stress level,\n- Mentally unstable."
+  }
+}
